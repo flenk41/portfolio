@@ -13,4 +13,12 @@ export class Portfolio {
         }
         return total;
     }
+
+    returnerlines() {
+        let active: string[] = [];
+        for (const asset of this.assets) {
+            active.push(`${asset.ticker} : ${asset.amount * asset.price}`);
+        }
+        return active;
+    }
 }
