@@ -9,7 +9,7 @@ export class Portfolio {
     total(): number {
         let total = 0;
         for (const asset of this.assets) {
-            total += asset.price * asset.amount;
+            total += asset.priceBuy * asset.amount;
         }
         return total;
     }
@@ -17,7 +17,7 @@ export class Portfolio {
     returnerlines() {
         let active: string[] = [];
         for (const asset of this.assets) {
-            active.push(`${asset.ticker} : ${asset.amount * asset.price}`);
+            active.push(`${asset.ticker} : ${asset.amount * asset.priceBuy}`);
         }
         return active;
     }

@@ -3,7 +3,7 @@ import { isAsset, parseAsset, type Asset } from "./asset.js"
 import { Portfolio } from "./portfolio.js";
 import { getPrice } from "./price.js";
 
-const json = readFileSync("portfolio.json", "utf-8");
+const json = readFileSync("my-portfolio.json", "utf-8");
 
 const assets = parseAsset(json);
 const portfolio = new Portfolio();
