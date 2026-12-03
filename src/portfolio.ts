@@ -17,7 +17,7 @@ export class Portfolio {
     returnerlines() {
         let active: string[] = [];
         for (const asset of this.assets) {
-            active.push(`${asset.ticker} : ${asset.amount * asset.priceBuy}`);
+            active.push(`${asset.ticker} : ${(asset.amount * asset.priceBuy).toFixed(2)}`);
         }
         return active;
     }
